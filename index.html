@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-CA">
   <!--have no mockups, I write my text part at first then design whole web based on my writting-->
+  <!--Have Asked GPT how to put a picture as background: background url Dec.8th-->
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,6 +11,7 @@
     <style>
       body {
         background-color: #4D352A;
+        background-image: url("background.jpeg");
         color: #3C2D25;
         font-family: "DM Sans", Arial, sans-serif;
         font-size: 18px;
@@ -47,6 +49,7 @@
         padding: 30px;
         box-sizing: border-box;
         background-color: #F1E4D0;
+        background-image: url("paper.jpeg");
         border: 2px solid #AE947A;
       }
 
@@ -117,51 +120,51 @@
       .section3 a:active {
         color: #3C2D25;
       }
-      
-#contents {
-    margin: 60px 0 30px;
-    padding: 30px;
-    border: 1px solid #AE947A;
-}
 
-#contents h2 {
-    text-align: center;
-    margin-top: 0;
-}
+      #contents {
+        margin: 60px 0 30px;
+        padding: 30px;
+        border: 1px solid #AE947A;
+      }
 
-#contents a {
-    display: grid;
-    grid-template-columns: 10% 90%;
-    padding: 25px;
-    margin: 15px 0;
-    border: 1px solid #AE947A;
-    text-decoration: none;
-}
+      #contents h2 {
+        text-align: center;
+        margin-top: 0;
+      }
 
-#contents h3 {
-    margin: 0;
-}
+      #contents a {
+        display: grid;
+        grid-template-columns: 10% 90%;
+        padding: 25px;
+        margin: 15px 0;
+        border: 1px solid #AE947A;
+        text-decoration: none;
+      }
 
-#contents p {
-    margin: 10px 0;
-}
+      #contents h3 {
+        margin: 0;
+      }
 
-#contents a:link {
-    color: #4D352A;
-}
+      #contents p {
+        margin: 10px 0;
+      }
 
-#contents a:visited {
-    color: #4D352A;
-}
+      #contents a:link {
+        color: #4D352A;
+      }
 
-#contents a:hover {
-    background-color: #D8BC98;
-    color: #73503C;
-}
+      #contents a:visited {
+        color: #4D352A;
+      }
 
-#contents a:active {
-    background-color: #AE947A;
-}
+      #contents a:hover {
+        background-color: #D8BC98;
+        color: #73503C;
+      }
+
+      #contents a:active {
+        background-color: #AE947A;
+      }
     </style>
   </head>
   <!-- nav and div part ask my mistakes from gpt then corrected them myself-->
@@ -177,9 +180,11 @@
         </ul>
       </nav>
 
-      <h1><p>
-        Beyond 16 Personalities –
-        </p> Jung Personality Theory</h1>
+      <h1>
+        <p>
+          Beyond 16 Personalities –
+        </p> Jung Personality Theory
+      </h1>
       <div class="section1">
 
         <div class="section2">
@@ -215,46 +220,46 @@
       <p>
         I created this website to introduce some cognitive functions which explore their possible connections with creativity, and at the end I will share some resources for those who wish to learn more.
       </p>
-<!-- AI-assisted component
+      <!-- AI-assisted component
 Tool: ChatGPT
 Prompt: [I want to add a highly interactive navigation bar to the page footer, can you teach me how ]
 Context: A menu interactive table of contents
 with hover effects and links to three existing pages.
 Date: December 8, 2026
 -->
-<div id="contents">
+      <div id="contents">
 
-  <h2>Begin Your Exploration</h2>
+        <h2>Begin Your Exploration</h2>
 
-  <p>Choose a chapter to continue your journey.</p>
+        <p>Choose a chapter to continue your journey.</p>
 
-  <a href="intro.html">
-    <h3>I</h3>
-    <div>
-      <h3>The Eight Cognitive Functions</h3>
-      <p>Understand the way we think.</p>
-    </div>
-  </a>
+        <a href="intro.html">
+          <h3>I</h3>
+          <div>
+            <h3>The Eight Cognitive Functions</h3>
+            <p>Understand the way we think.</p>
+          </div>
+        </a>
 
-  <a href="examples.html">
-    <h3>II</h3>
-    <div>
-      <h3>Personality in the Spotlight</h3>
-      <p>Explore personality through creativity.</p>
-    </div>
-  </a>
+        <a href="examples.html">
+          <h3>II</h3>
+          <div>
+            <h3>Personality in the Spotlight</h3>
+            <p>Explore personality through creativity.</p>
+          </div>
+        </a>
 
-  <a href="resources.html">
-    <h3>III</h3>
-    <div>
-      <h3>Discover Yourself</h3>
-      <p>Reflect on your own cognitive preferences.</p>
-      <!--GPT help ends-->
-      
-    </div>
-  </a>
+        <a href="resources.html">
+          <h3>III</h3>
+          <div>
+            <h3>Discover Yourself</h3>
+            <p>Reflect on your own cognitive preferences.</p>
+            <!--GPT help ends-->
 
-</div>
+          </div>
+        </a>
+
+      </div>
     </div>
   </body>
 </html>
