@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en-CA">
-
+  <!--have no mockups, I write my text part at first then design whole web based on my writting-->
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,24 +9,36 @@
 
     <style>
       body {
-        background-color: #F5F0E6;
-        color: #343630;
+        background-color: #4D352A;
+        color: #3C2D25;
         font-family: "DM Sans", Arial, sans-serif;
-        font-size: 16px;
+        font-size: 18px;
         line-height: 1.6;
       }
 
       h1,
-      h2 {
+      h2,
+      h3 {
         font-family: "Libre Baskerville", Georgia, serif;
       }
 
       h1 {
-        font-size: 3em;
+        font-size: 2.8em;
+        text-align: center;
       }
 
       h2 {
-        font-size: 2em;
+        font-size: 1.9em;
+        margin-top: 40px;
+        margin-bottom: 20px;
+      }
+
+      h3 {
+        font-size: 1.5em;
+      }
+
+      p {
+        margin: 25px 0;
       }
 
       .container {
@@ -34,14 +46,17 @@
         margin: 0 auto;
         padding: 30px;
         box-sizing: border-box;
+        background-color: #F1E4D0;
+        border: 2px solid #AE947A;
       }
 
       nav {
-        background-color: #E8DFC9;
+        background-color: #73503C;
         padding: 15px 20px;
         margin-bottom: 40px;
-        border-top: 1px solid #BBAE94;
-        border-bottom: 1px solid #BBAE94;
+        border: 2px solid #563A2D;
+        position: sticky;
+        top: 0;
       }
 
       nav ul {
@@ -63,16 +78,51 @@
         text-decoration: none;
       }
 
+      nav a:visited {
+        color: #F5E8D7;
+      }
+
       nav a:hover {
-        color: #A56E64;
+        color: #E6C29F;
+      }
+
+      .section1 {
+        display: grid;
+        grid-template-columns: 40% 60%;
+      }
+
+      .section2 {
+        padding: 20px;
+      }
+
+      .section3 {
+        padding: 30px;
+        background-color: #D8BC98;
+        border: 1px solid #AE947A;
+        line-height: 1.6;
+      }
+
+      .section3 a:link {
+        color: #4D352A;
+      }
+
+      .section3 a:visited {
+        color: #4D352A;
+      }
+
+      .section3 a:hover {
+        color: #9A5E43;
+      }
+
+      .section3 a:active {
+        color: #3C2D25;
       }
     </style>
   </head>
-<!-- nav part ask my mistakes from gpt then corrected them myself-->
-  
+  <!-- nav and div part ask my mistakes from gpt then corrected them myself-->
+  <!--GPT suggested to div my containers into sections-->
   <body>
     <div class="container">
-      <h1>Beyond 16 Personalities – Jung Personality Theory</h1>
       <nav>
         <ul>
           <li><a href="index.html">Home</a></li>
@@ -82,16 +132,34 @@
         </ul>
       </nav>
 
+      <h1><p>
+        Beyond 16 Personalities –
+        </p> Jung Personality Theory</h1>
+      <div class="section1">
+
+        <div class="section2">
+          <a href="intro.html">
+            <img src="jung.jpg" alt="Portrait of Carl Gustav Jung" width="400" height="500">
+          </a>
+          <p>Carl Gustav Jung</p>
+        </div>
+
+        <div class="section3">
+          <h3>What lies beyond those four letters?</h3>
+
+          <p>
+            You may have heard of the MBTI personality test. Perhaps you have taken a personality test, discussed your results with friends, or come across familiar combinations of letters such as INFP, ENTP, and ISTP.
+          </p>
+          <p>
+            But have you wondered what lies behind those four letters?
+            The Myers-Briggs Type Indicator (MBTI) was inspired by the theory of psychological types developed by Swiss psychiatrist Carl Gustav Jung. His theory explores how people perceive the world, process information and make decisions. </p>
+          <a href="intro.html">Explore the Functions</a>
+        </div>
+      </div>
+
       <h2>
         More Than a Personality Type
       </h2>
-      <p>
-        You may have heard of the MBTI personality test. Perhaps you have taken a personality test, discussed your results with friends, or come across familiar combinations of letters such as INFP, ENTP, and ISTP.
-      </p>
-      <p>
-        But have you wondered what lies behind those four letters?
-        The Myers-Briggs Type Indicator (MBTI) was inspired by the theory of psychological types developed by Swiss psychiatrist Carl Gustav Jung. His theory explores how people perceive the world, process information and make decisions.
-      </p>
       <p>
         Rather than simply describing what a person is like, cognitive functions offer a framework for exploring people's inner thinking&feeling style and how they know the world.
       </p>
